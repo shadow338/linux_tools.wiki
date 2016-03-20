@@ -1,6 +1,9 @@
 john - active password cracking tool
+
 rkhunter - rootkit, backdoor, sniffer and exploit scanner
+
 nikto - webserver vuln. scanner
+
 httping - ping-like program for http-requests
 httperf - HTTP server performance tester
 apachetop - Realtime Apache monitoring tool
